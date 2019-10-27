@@ -40,6 +40,7 @@ Voice of Humanity touches on a wide range of topics. For now, the page is a bit 
 ## Currency Design
 
 [Currency Design Workshop, Commons Engine](https://commonsengine.org/workshop/)
+
 [Currency Design with Arthur Brock and Grace Rachmany @ Holochain Hackathon in Prague](https://youtu.be/kZ8hWR5yW9Y)
 
 ## Community Currencies
