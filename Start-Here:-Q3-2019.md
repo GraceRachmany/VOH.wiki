@@ -26,6 +26,6 @@ Feel free to suggest other material for this and the [Reference Page](https://gi
 * [What the Protests Breaking Out All Over the World Have in Common](https://slate.com/news-and-politics/2019/10/austerity-protests-chile-ecuador-lebanon.html)
 * [Governments Using Software, Camera Advances To Spy On Citizens Nonstop](https://www.forbes.com/sites/jonmarkman/2019/04/30/governments-using-software-camera-advances-to-spy-on-citizens-nonstop/#121f412e6061)
 * [Emergence: Daniel Schmachtenberger](https://youtu.be/eh7qvXfGQho)
-* Current Version of the VoH Whitepaper
+* [Voice of Humanity Whitepaper Oct2019](http://www.daoleadership.com/wp-content/uploads/2019/10/Voice-of-Humanity-Whitepaper-October-2019.pdf)
 
 Deeper and more extensive material is found on the [Reference Page](https://github.com/GraceRachmany/VOH/wiki/Reference-Material).
