@@ -1,16 +1,21 @@
 # Voice of Humanity
+
 Note: If you see any funkiness, consider that an opportunity to teach Grace how to properly use Github. I'm not even sure Github is the right forum for this, but it is a kind of default in the industry. 
 
 ## Some VoH History
+
 Voice of Humanity started as a thought experiment, triggered by the Arab Spring in the early 2010s. Humans have new technology for just about everything but not for governance. If we were to start, not by fixing current systems, but by asking "What is government? What is governance? What should be governed? And how?" When we initially talked to people about this idea, they would usually misquote Winston Churhchill and say that democracy is the best form of government we've got, as if there is some upper limit on what we could invent in the realm of governance. But there isn't. We could invent whatever we want, just as people have done in every other human realm.
 
 ## Some Current Thinking
+
 As of this writing, November 2019, I perceive Voice of Humanity to be holding a space of wholeness in envisioning new forms of governance. While quite a bit of new technology is being developed in the area of governance, most of it seems to either lack a holistic view of what it would take to encompass all components of governance or to say "some things can't be established as protocol." That's a funny thing to say. Human protocols have existed since the invention of the spoken word. 
 
 Voice of Humanity holds a space for what governance would encompass, and Voice of Humanity is starting to build components of that system. It is unlikely we will build the entire system as a whole, but just by identifying the complete solution, we are able to identify the most sorely missing components, the integration interfaces, collaborations and potential standards that would be needed to create a full governance system alliance. Our ambition is to create a system where any group of people, of any size, with any challenge or opportunity, of any size, can make efficient and optimal solutions to their challenge, take actions to implement that solution, and take full responsibility for the outcomes.
 
 # The Voice of Humanity Systems View
+
 So, what is this holistic view of governance? 
+
 {{http://www.daoleadership.com/wp-content/uploads/2019/10/Governance.gif|Governance Model Voice of Humanity}}
 * Identity and reputation: The fundamental holon for Voice of Humanity is the individual human, and each human should have their own self-sovereign identity (SSID). Many SSID solutions are already available, and one of VoH's areas of work is helping establish industry standards and interoperability to support rapid adoption of SSID solutions among decentralized governance (dGov) projects. 
 * Acculturation: All human activity happens inside of rules, norms, and communications mechanisms. Yet, most of the digital platforms in the area of dGov ignore acculturation and onboarding. The assumption is that people come together to govern something because they already have shared values, and that if they don't, they can leave. However, all intentional communities have created such acculturation processes, because the desire is to create a cohesive rather than fragmented culture. The most critical issues facing humankind today are issues we cannot escape as communities or individuals. Further, "acculturation" has been left to the social media and surveillance capitalism players, resulting in many antisocial and even sociopathic behaviors to become normalized. We can change culture through digital platforms, thus we consider it essential to build in an acculturation process of creating norms and standards that can be learned and improved through use of the platform. For highly divisive issues, trolls, and tragic experiences, the onboarding process will include specific modules designed to onboard people in those situations.
