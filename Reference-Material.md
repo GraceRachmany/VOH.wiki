@@ -5,17 +5,21 @@ Voice of Humanity touches on a wide range of topics. For now, the page is a bit 
 ## Decentralization and Emergence
 
 [Arthur Brock - A Nature-Inspired Approach To Distributed Systems and Currency](https://youtu.be/4n4NUh2i4d8)
+
 [Daniel Schmachtenberger – Solving The Generator Functions of Existential Risks](https://futurethinkers.org/daniel-schmachtenberger-generator-functions/) This is a very long 3-part podcast, but worthwhile foundation for thinking about decentralization and evolving society. 
 
 ## Commoning
 
 [What is Commoning?](https://www.onthecommons.org/work/what-commoning-anyway)
+
 [Commoning: All the references that aren't here](http://www.bollier.org/new-to-the-commons)
 
 ## Self-Sovereign Identity
 
 [DIF: Decentralized Identity Foundation](https://identity.foundation/)
+
 [Self-sovereign-identity: Christopher Allen](https://github.com/ChristopherA/self-sovereign-identity)
+
 [Identity Woman Blog](https://identitywoman.net/blog/)
 
 ## Projects in VoH direction
