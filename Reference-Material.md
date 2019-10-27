@@ -2,6 +2,8 @@
 
 Voice of Humanity touches on a wide range of topics. For now, the page is a bit random and includes what I happened to remember is useful. Start where it feels appropriate for you, and please add links and information as you think they might be useful.
 
+[Voice of Humanity Whitepaper Oct2019](http://www.daoleadership.com/wp-content/uploads/2019/10/Voice-of-Humanity-Whitepaper-October-2019.pdf)
+
 ## Decentralization and Emergence
 
 [Arthur Brock - A Nature-Inspired Approach To Distributed Systems and Currency](https://youtu.be/4n4NUh2i4d8)
