@@ -55,6 +55,8 @@ Voice of Humanity touches on a wide range of topics. For now, the page is a bit 
 
 [Brixton Pound](http://brixtonpound.org/)
 
+[Research on Community Currencies in Africa](https://www.grassrootseconomics.org/research)
+
 ## Intentional Communities
 
 [Seeds](https://joinseeds.com/)
