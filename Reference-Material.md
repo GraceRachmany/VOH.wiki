@@ -47,6 +47,13 @@ Voice of Humanity touches on a wide range of topics. For now, the page is a bit 
 
 ## Community Currencies
 
+[Community Currencies in the 21st Century](https://centerforneweconomics.org/publications/local-currencies-in-the-21st-century-understanding-money-building-local-economies-renewing-community/)
+[List of Community Currencies in the US](https://en.wikipedia.org/wiki/List_of_community_currencies_in_the_United_States)
+
+[List of Canadian Community Currencies](https://en.wikipedia.org/wiki/List_of_community_currencies_in_Canada)
+
+[Brixton Pound](http://brixtonpound.org/)
+
 ## Intentional Communities
 
 [Seeds](https://joinseeds.com/)
