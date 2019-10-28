@@ -29,3 +29,7 @@ Feel free to suggest other material for this and the [Reference Page](https://gi
 * [Voice of Humanity Whitepaper Oct2019](http://www.daoleadership.com/wp-content/uploads/2019/10/Voice-of-Humanity-Whitepaper-October-2019.pdf)
 
 Deeper and more extensive material is found on the [Reference Page](https://github.com/GraceRachmany/VOH/wiki/Reference-Material).
+
+### We meet on a fortnightly basis via Zoom. 
+
+To join the calls, reach out to Grace directy grace@daoleadership.com
