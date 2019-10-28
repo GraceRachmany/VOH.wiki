@@ -2,6 +2,10 @@
 
 Note: If you see any funkiness, consider that an opportunity to teach Grace how to properly use Github. I'm not even sure Github is the right forum for this, but it is a kind of default in the industry.
 
+### We meet via Zoom on a fortnightly basis. To join reach out to Grace directly.
+
+grace@daoleadership.com
+
 ## Some VoH History
 
 Voice of Humanity started as a thought experiment, triggered by the Arab Spring in the early 2010s. Humans have new technology for just about everything but not for governance. If we were to start, not by fixing current systems, but by asking "What is government? What is governance? What should be governed? And how?" When we initially talked to people about this idea, they would usually misquote Winston Churhchill and say that democracy is the best form of government we've got, as if there is some upper limit on what we could invent in the realm of governance. But there isn't. We could invent whatever we want, just as people have done in every other human realm.
