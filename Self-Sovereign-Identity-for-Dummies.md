@@ -39,6 +39,8 @@ The DID is a string of numbers (like a URL) that is used specifically for the in
 
 The VC is the data about you. It's a Verifiable Credential because the data came from somewhere. This heartbeat data came from a Fitbit or from an EEG. The source of the data is important, of course. If the bank tells you this person has a good credit rating, it's different than if I tell you they are cool about money. A VC could be self-testified, and it could be a fact verified by multiple sources, just like in the real world.
 
+A "Digital Identity" would be the digital identifier (DID) plus the set of information (VC). So your identity in general or vis-a-vis some other entity contains an identifier and the credentials that go along with it. 
+
 # What is a standard?
 
 A standard would allow any application to understand an identity from another application. The DID would have to be a specific number of digits in a specific format, and everyone would agree to that standard. I wish it were that simple, but really it looks like this: [https://www.w3.org/TR/did-core/](https://www.w3.org/TR/did-core/)
