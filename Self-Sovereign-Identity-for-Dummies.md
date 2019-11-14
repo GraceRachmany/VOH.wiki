@@ -39,7 +39,11 @@ The DID is a string of numbers (like a URL) that is used specifically for the in
 
 The VC is the data about you. It's a Verifiable Credential because the data came from somewhere. This heartbeat data came from a Fitbit or from an EEG. The source of the data is important, of course. If the bank tells you this person has a good credit rating, it's different than if I tell you they are cool about money. A VC could be self-testified, and it could be a fact verified by multiple sources, just like in the real world.
 
-# It's happening again
+# What is a standard?
+
+A standard would allow any application to understand an identity from another application. The DID would have to be a specific number of digits in a specific format, and everyone would agree to that standard. I wish it were that simple, but really it looks like this: [https://www.w3.org/TR/did-core/](https://www.w3.org/TR/did-core/)
+
+That's just for the DID. There are all kinds of other parts, like how should a Verifiable Credential look and a bunch of "protocols" that need to be decided upon before this is really useful for the industry. All of these things need to be decided so that one app can talk to another app, just like if I send you my IBAN or SWIFT banking number, your bank knows what that is. 
 
 Blockchain architecture is giving tech people an opportunity to create a solution for identity that would not be owned by Google and Facebook. So far, it looks a lot like before: a bunch of techies bickering about stuff nobody understands. If they stop their bickering and work together, we have a chance to own our data. It's unlikely we can restore everything that's out there so far, but we have to start where we are and hope for the best. 
 
