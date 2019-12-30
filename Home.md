@@ -33,5 +33,5 @@ So, what is this holistic view of governance?
 * Security: Security of the VoH platform extends beyond the security of the cryptocurrency, code, and hosting to the security of the individuals participating. Creating a new monetary system, or using a new system outside of the fiat system, can be dangerous in and of itself in certain cultures and nations. VoH will create the appropriate protocols to protect its network and the individuals who participate and lead in the network.
 
 ## Written material
-* [MVP 3-pager](http://www.daoleadership.com/wp-content/uploads/2019/11/Proposals-MVP-SSI-BetterBallot-1.pdf)
+* [MVP 3-pager](http://www.daoleadership.com/wp-content/uploads/2019/12/Proposals-MVP-SSI-Jan2020.pdf)
 * [Voice of Humanity Whitepaper Oct2019](http://www.daoleadership.com/wp-content/uploads/2019/10/Voice-of-Humanity-Whitepaper-October-2019.pdf)
