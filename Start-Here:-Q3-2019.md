@@ -20,7 +20,7 @@ Currently we are looking to get some of the central figures in the SSID communit
 
 If you are just joining our meetings, here are some links that might be useful to orient you towards the thinking around Voice of Humanity. I tried to pick relatively short pieces that give a higher level overview.  
 
-Feel free to suggest other material for this and the [Reference Page](http://www.daoleadership.com/wp-content/uploads/2019/11/Proposals-MVP-SSI-BetterBallot-1.pdf).
+Feel free to suggest other material for this and the [Reference Page](http://www.daoleadership.com/wp-content/uploads/2019/12/Proposals-MVP-SSI-Jan2020.pdf).
 
 * [Proposal making in DAOs: the limitations of “Anyone Proposes Anything”](https://hackernoon.com/proposal-making-in-daos-the-limitations-of-anyone-can-propose-anything-gn3lh35w1)
 * [What the Protests Breaking Out All Over the World Have in Common](https://slate.com/news-and-politics/2019/10/austerity-protests-chile-ecuador-lebanon.html)
