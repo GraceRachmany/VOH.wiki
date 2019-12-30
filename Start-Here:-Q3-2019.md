@@ -14,7 +14,7 @@ The first area we would like to address is the area of Self-Sovereign Identity (
 
 Currently we are looking to get some of the central figures in the SSID community say they would agree to doing an MVP together with us, and then apply for funding to implement the MVP. The following document (work in progress, design of initial app in progress) represents a proposal to the SSID community.
 
-[MVP Proposal Document for SSID](http://www.daoleadership.com/wp-content/uploads/2019/10/Proposals-MVP-SSI-BetterBallot-1.pdf)
+[MVP Proposal Document for SSID](http://www.daoleadership.com/wp-content/uploads/2019/12/Proposals-MVP-SSI-Jan2020.pdf)
 
 ## Other stuff for the start
 
