@@ -1,0 +1,7 @@
+Money is one of the important interoperability protocols that has allowed humans to coordinate on large scale. However, our current monetary system doesn't fit well with distributed governance systems, because of its tendency to concentrate wealth in the hands of a few. Interest-free or demurrage (negative interest rate) moneys are one way to counter this problem, but these currencies are still fundamentally extractive in nature and represent only one potential representation of value. 
+
+For regenerative communities, a different form of currency is needed to help them coordinate at scale and to represent the values that these communities hold. 
+
+The Sufficiency Currency Project seeks to create the infrastructure for a sustainable economy based on an alternative currency system that would work for coordinating regenerative projects such as permaculture, ecovillages and urban commons. The existing monetary system doesn’t map well onto the regenerative economy, so the Sufficiency Currency Project is designing economic signaling systems that align with the values and goals of the regenerative movement. 
+
+[Sufficiency Currency Whitepaper August 2020](http://www.daoleadership.com/wp-content/uploads/2020/08/VoH-SufficiencyCurrency-V2-August2020.pdf)
