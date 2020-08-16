@@ -1,8 +1,7 @@
 # Voice of Humanity
 
-Note: If you see any funkiness, consider that an opportunity to teach Grace how to properly use Github. I'm not even sure Github is the right forum for this, but it is a kind of default in the industry.
 
-### We meet via Zoom on a fortnightly basis. To join reach out to Grace directly.
+### If you're interested in getting involved, reach out to Grace directly.
 
 grace@daoleadership.com
 
