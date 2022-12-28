@@ -9,7 +9,7 @@ grace@daoleadership.com
 
 Voice of Humanity started as a thought experiment, triggered by the Arab Spring in the early 2010s. Humans have new technology for just about everything but not for governance. If we were to start, not by fixing current systems, but by asking "What is government? What is governance? What should be governed? And how?" When we initially talked to people about this idea, they would usually misquote Winston Churhchill and say that democracy is the best form of government we've got, as if there is some upper limit on what we could invent in the realm of governance. But there isn't. We could invent whatever we want, just as people have done in every other human realm.
 
-## Some Current Thinking
+## 2019 Updated Thinking
 
 As of this writing, November 2019, I perceive Voice of Humanity to be holding a space of wholeness in envisioning new forms of governance. While quite a bit of new technology is being developed in the area of governance, most of it seems to either lack a holistic view of what it would take to encompass all components of governance or to say "some things can't be established as protocol." That's a funny thing to say. Human protocols have existed since the invention of the spoken word.
 
@@ -31,8 +31,13 @@ So, what is this holistic view of governance?
 * Currencies and/or other types of visibility measures: Voice of Humanity’s underlying system is based on a form of digital cash that represents people’s contribution to society as a whole. Value is not scarce: anyone can produce value for another human by listening, smiling, or giving advice. Those forms of value are no more or less valuable than serving someone a meal, sewing a garment, or sweeping the streets. By creating a digital currencies that represent different types of values in each community, and currencies that are based on people's work and time, VoH creates a fundamental economy that is more logical as well as more representative of human values, creating balance and sustainability based on the values that each community chooses to measure.
 * Security: Security of the VoH platform extends beyond the security of the cryptocurrency, code, and hosting to the security of the individuals participating. Creating a new monetary system, or using a new system outside of the fiat system, can be dangerous in and of itself in certain cultures and nations. VoH will create the appropriate protocols to protect its network and the individuals who participate and lead in the network.
 
+## The Flows Update 2022
+Voice of Humanity did research in 2019-2021 around the sufficiency currency project, looking at how ecovillages, cooperatives, and other types of villages could form a Regional Economy and Regional Identity System that would supplement the default financial system, with the goal of creating stronger regional resilience and allowing democracy to evolve outside of the pressures of the capitalist and extractive economy. The team also spent a week designing an MVP. The information about the [Sufficiency Currency can be found here](https://www.voiceofhumanity.one/sufficiency-currency/). Voice of Humanity has put together a budget and begun fundraising efforts for the regional sufficiency currency. 
+
 ## Written material
-The Voice of Humanity Whitepaper gives a full overview of the vision for distributed digital democracy. The other two papers are potential starting points that could be funded as MVPs or initial projects to start working on VoH. 
+The Voice of Humanity Whitepaper gives a full overview of the original vision for distributed digital democracy. As the vision evolves, we have written more whitepapers that focus on the underlying infrastructure for democracy, specifically in 2021-2022 we focused on value-exchange and resource distribution systems (economy). The other two papers are potential starting points that could be funded as MVPs or initial projects to start working on VoH. 
+
+* [Priceless Economics Whitepaper May 2022](http://pricelessdao.io/wp-content/uploads/2022/09/PricelessDAO-WhitepaperV1-1.pdf)
 * [MVP for Proposal-making 3-pager](http://www.daoleadership.com/wp-content/uploads/2019/12/Proposals-MVP-SSI-Jan2020.pdf)
 * [Voice of Humanity Whitepaper Oct2019](http://www.daoleadership.com/wp-content/uploads/2019/10/Voice-of-Humanity-Whitepaper-October-2019.pdf)
 * [Sufficiency Currency Whitepaper August 2020](http://www.daoleadership.com/wp-content/uploads/2020/08/VoH-SufficiencyCurrency-V2-August2020.pdf)
