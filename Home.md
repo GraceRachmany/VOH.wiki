@@ -3,7 +3,8 @@
 
 ### If you're interested in getting involved, reach out to Grace directly.
 
-grace@daoleadership.com
+grace@voiceofhumanity.one
+The most updated websites are [Voice of Humanity](https://www.voiceofhumanity.one/)  and [PricelessDAO](https://www.pricelessdao.io/) 
 
 ## Some VoH History
 
