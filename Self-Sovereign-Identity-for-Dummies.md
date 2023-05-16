@@ -49,3 +49,5 @@ That's just for the DID. There are all kinds of other parts, like how should a V
 
 Blockchain architecture is giving tech people an opportunity to create a solution for identity that would not be owned by Google and Facebook. So far, it looks a lot like before: a bunch of techies bickering about stuff nobody understands. If they stop their bickering and work together, we have a chance to own our data. It's unlikely we can restore everything that's out there so far, but we have to start where we are and hope for the best. 
 
+# Addendum: Is data personal?
+Data is seldom created as individual data. A group photograph is presumably the personal collective data of all the people in the group, so if one person shares it, they are sharing everyone's data. If you get a DNA test, you are also exposing information about other people's DNA. For an excellent discussion of this issue, check out [RadicalXchange's Data Freedom Act.](https://www.radicalxchange.org/media/papers/data-freedom-act.pdf). 
