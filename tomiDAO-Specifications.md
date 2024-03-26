@@ -1,6 +1,15 @@
 2024 This DAO specification is my latest thinking about DAO creation and forms of tooling. It was produced as contract work for www.tomi.com
 The reputation system described is a preliminary specification that is under development in Q2 2024.
 
+Alerts are being dealt with in the coming days.
+
+
+
+
+
+
+
+
 
 <!-----
 
