@@ -40,12 +40,23 @@ So, what is this holistic view of governance?
 
 ## 2023 DAO specifications and Blueprint for Decentralization
 
-In 2023, Grace worked with an anonymous team of DAOowl, Camel, and azLion for the creation of a DAO specification for a Domain Name Service and a content moderation mechanism for a system to be developed by tomi.com. Although the project has pivoted since, the specification is of general interest to DAOs and represents a progression in the Voice of Humanity thinking around a real use case. The work has been published in this repository. [TomiDAO Specifications, DAO for a decentralized DNS system](https://docs.google.com/document/d/1wcEf9qJHvGh3FdLxXFzN5l0NHuESFLQAgoIJW8zKfKU/edit?pli=1#heading=h.sdzf7jb6q9k3)
+In 2023, Grace worked with an anonymous team of DAOowl, Camel, and azLion for the creation of a DAO specification for a Domain Name Service and a content moderation mechanism for a system to be developed by tomi.com. Much of the work on the reputation system was done with the help of Walt.id. Although the project has pivoted since, the specification is of general interest to DAOs and represents a progression in the Voice of Humanity thinking around a real use case. The work has been published in this repository. [TomiDAO Specifications, DAO for a decentralized DNS system](https://docs.google.com/document/d/1wcEf9qJHvGh3FdLxXFzN5l0NHuESFLQAgoIJW8zKfKU/edit?pli=1#heading=h.sdzf7jb6q9k3)
 
 Thinking about DAOs and decentralized governance progressed with the election of a Supervisory Council for the SingularityNET ecosystem. As a result of a six-month collaboration with Daniel Ospina, Xonny Sholla, Esther Galfalvi, and Elisabeth Cusma, the team published a comprehensive Blueprint for Decentralization which was not published as of this update to the Github. The draft can be found in the links to Written Material below.
 
 
 ## 2024 Network of Networks research and specifications
+In 2024, Voice of Humanity merged with Foundations Earth to create an organization called Sideways. Based on the reputation and certificates specifications work done with tomi.com, Sideways started seeking use cases for how to help coalitions, networks, and consortia better collaborate. The summary of this work will be published under the Sideways collaboration. 
+
+The research identified three main problems which spawned three specifications which will be initially published in this repository.
+
+* Identification of bad actors. Groups and individuals recognize the need to get to know their partner organizations/workers over time, and they didn't feel a reputation system would significantly reduce the time it takes to get to build trust and working relationships. However, that is conditioned on the fact that neither side is a bad actor. In a highly fluid network of individuals and organizations, there is a lack of mechanisms for preventing bad actors from doing damage.
+
+* Identification of who is "in" the network. Groups cannot identify members of other groups easily. People can say they belong to a group, but it often doesn't mean anything. Joining a group or consortium is often as simple as declaring yourself a member. Proof of membership doesn't exist in most cases, or it is not a meaningful identification.
+
+* Budget allocation and project resourcing. Competitive means (DAOs, Hackathons, contests) for budgeting of projects is time-consuming and the results are patchy. Several organizations have been struggling to find ways of cobudgeting that encourage collaboration, enable team formation, and develop the best projects. 
+
+[Radical cobudgeting and cofunding and adaptive system project resourcing] (https://github.com/GraceRachmany/VOH/wiki/Radical-Cobudgeting-and-Adaptive-System-Project-Resourcing)
 
 
 ## Written material
@@ -57,3 +68,5 @@ The Voice of Humanity Whitepaper gives a full overview of the original vision fo
 * [Sufficiency Currency Whitepaper August 2020](http://www.daoleadership.com/wp-content/uploads/2020/08/VoH-SufficiencyCurrency-V2-August2020.pdf)
 * [TomiDAO Specifications, DAO for a decentralized DNS system December 2023](https://docs.google.com/document/d/1wcEf9qJHvGh3FdLxXFzN5l0NHuESFLQAgoIJW8zKfKU/edit?pli=1#heading=h.sdzf7jb6q9k3)
 * [Blueprint for Decentralization May 2024, jointly created with Daniel Ospina, Elisabeth Cusma, Esther Galfalvi](https://docs.google.com/document/d/1wcEf9qJHvGh3FdLxXFzN5l0NHuESFLQAgoIJW8zKfKU/edit?pli=1#heading=h.sdzf7jb6q9k3)
+* [Radical cobudgeting and cofunding and adaptive system project resourcing
+](https://github.com/GraceRachmany/VOH/wiki/Radical-Cobudgeting-and-Adaptive-System-Project-Resourcing)
