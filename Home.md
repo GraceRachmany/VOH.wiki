@@ -1,5 +1,6 @@
 # Voice of Humanity
 
+The following chronology follows the work on Voice of Humanity on decentralized governance, documentation and specifications that are related to how the team has envisioned decentralized and distributed governance over time. For the latest work, scroll to the bottom.
 
 ### If you're interested in getting involved, reach out to Grace directly.
 
@@ -37,6 +38,15 @@ So, what is this holistic view of governance?
 * Currencies and/or other types of visibility measures: Voice of Humanity’s underlying system is based on a form of digital cash that represents people’s contribution to society as a whole. Value is not scarce: anyone can produce value for another human by listening, smiling, or giving advice. Those forms of value are no more or less valuable than serving someone a meal, sewing a garment, or sweeping the streets. By creating a digital currencies that represent different types of values in each community, and currencies that are based on people's work and time, VoH creates a fundamental economy that is more logical as well as more representative of human values, creating balance and sustainability based on the values that each community chooses to measure.
 * Security: Security of the VoH platform extends beyond the security of the cryptocurrency, code, and hosting to the security of the individuals participating. Creating a new monetary system, or using a new system outside of the fiat system, can be dangerous in and of itself in certain cultures and nations. VoH will create the appropriate protocols to protect its network and the individuals who participate and lead in the network.
 
+## 2023 DAO specifications and Blueprint for Decentralization
+
+In 2023, Grace worked with an anonymous team of DAOowl, Camel, and azLion for the creation of a DAO specification for a Domain Name Service and a content moderation mechanism for a system to be developed by tomi.com. Although the project has pivoted since, the specification is of general interest to DAOs and represents a progression in the Voice of Humanity thinking around a real use case. The work has been published in this repository. [TomiDAO Specifications, DAO for a decentralized DNS system](https://docs.google.com/document/d/1wcEf9qJHvGh3FdLxXFzN5l0NHuESFLQAgoIJW8zKfKU/edit?pli=1#heading=h.sdzf7jb6q9k3)
+
+Thinking about DAOs and decentralized governance progressed with the election of a Supervisory Council for the SingularityNET ecosystem. As a result of a six-month collaboration with Daniel Ospina, Xonny Sholla, Esther Galfalvi, and Elisabeth Cusma, the team published a comprehensive Blueprint for Decentralization which was not published as of this update to the Github. The draft can be found in the links to Written Material below.
+
+
+## 2024 Network of Networks research and specifications
+
 
 ## Written material
 The Voice of Humanity Whitepaper gives a full overview of the original vision for distributed digital democracy. As the vision evolves, we have written more whitepapers that focus on the underlying infrastructure for democracy, specifically in 2021-2022 we focused on value-exchange and resource distribution systems (economy). The other two papers are potential starting points that could be funded as MVPs or initial projects to start working on VoH. 
@@ -45,3 +55,5 @@ The Voice of Humanity Whitepaper gives a full overview of the original vision fo
 * [MVP for Proposal-making 3-pager](http://www.daoleadership.com/wp-content/uploads/2019/12/Proposals-MVP-SSI-Jan2020.pdf)
 * [Voice of Humanity Whitepaper Oct2019](http://www.daoleadership.com/wp-content/uploads/2019/10/Voice-of-Humanity-Whitepaper-October-2019.pdf)
 * [Sufficiency Currency Whitepaper August 2020](http://www.daoleadership.com/wp-content/uploads/2020/08/VoH-SufficiencyCurrency-V2-August2020.pdf)
+* [TomiDAO Specifications, DAO for a decentralized DNS system](https://docs.google.com/document/d/1wcEf9qJHvGh3FdLxXFzN5l0NHuESFLQAgoIJW8zKfKU/edit?pli=1#heading=h.sdzf7jb6q9k3)
+* [Blueprint for Decentralization May 2024, jointly created with Daniel Ospina, Elisabeth Cusma, Esther Galfalvi](https://docs.google.com/document/d/1wcEf9qJHvGh3FdLxXFzN5l0NHuESFLQAgoIJW8zKfKU/edit?pli=1#heading=h.sdzf7jb6q9k3)
