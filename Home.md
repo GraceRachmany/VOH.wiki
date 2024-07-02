@@ -55,5 +55,5 @@ The Voice of Humanity Whitepaper gives a full overview of the original vision fo
 * [MVP for Proposal-making 3-pager](http://www.daoleadership.com/wp-content/uploads/2019/12/Proposals-MVP-SSI-Jan2020.pdf)
 * [Voice of Humanity Whitepaper Oct2019](http://www.daoleadership.com/wp-content/uploads/2019/10/Voice-of-Humanity-Whitepaper-October-2019.pdf)
 * [Sufficiency Currency Whitepaper August 2020](http://www.daoleadership.com/wp-content/uploads/2020/08/VoH-SufficiencyCurrency-V2-August2020.pdf)
-* [TomiDAO Specifications, DAO for a decentralized DNS system](https://docs.google.com/document/d/1wcEf9qJHvGh3FdLxXFzN5l0NHuESFLQAgoIJW8zKfKU/edit?pli=1#heading=h.sdzf7jb6q9k3)
+* [TomiDAO Specifications, DAO for a decentralized DNS system December 2023](https://docs.google.com/document/d/1wcEf9qJHvGh3FdLxXFzN5l0NHuESFLQAgoIJW8zKfKU/edit?pli=1#heading=h.sdzf7jb6q9k3)
 * [Blueprint for Decentralization May 2024, jointly created with Daniel Ospina, Elisabeth Cusma, Esther Galfalvi](https://docs.google.com/document/d/1wcEf9qJHvGh3FdLxXFzN5l0NHuESFLQAgoIJW8zKfKU/edit?pli=1#heading=h.sdzf7jb6q9k3)
