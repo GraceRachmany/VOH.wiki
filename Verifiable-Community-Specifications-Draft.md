@@ -34,11 +34,6 @@ Hypothesis: by having certifying entities that vouch for individuals, and take o
 
 
 
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
 
 
 # Introduction: Verifiable Community
@@ -96,12 +91,7 @@ For context: While Sideways is mainly concerned with IRL human interactions and 
 
 **Organizational Challenge: **How can an organization maintain and evolve cultural norms and ensure that members continue to represent those cultural norms consistently? The approach taken in this paper sees the organization as the basic unit of human functioning, and allows each organization to maintain its own standards. An organization is any group of 3 or more people operating under a recognizable name. A network or ecosystem is a collaboration among multiple groups. 
 
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
+(Competitive table illustration)
 
 
 
@@ -353,25 +343,14 @@ The system outlined in this document separates these processes so that the contr
 
 On the first level, it’s easy to imagine this system as an app like the pay application on your mobile phone. 
 
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
+(Image)
 
 
 Your app has the details of your bank or credit card. The shop has a point of sale system which knows how to read the credit card, and you approve the purchase. In this system, we would say the bank is the “Issuer” and the shop is a “Verifier”. You are the person in control of the interaction. You could choose a different credit card, for example. Notice also that the Verifier, the shop, can decide that they take cash only. The Verifier has the “access” that you want, and they ultimately can decide what types of money are good at their shop.
 
 An example closer to the identification system described here is the one below, where you get a university degree.
 
-
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image4.png "image_tooltip")
-
+(Image)
 
 The university issues the degree, let’s say it’s an architecture certification. When you apply for the job, you show the degree. The employer decides whether they trust the certification for that job. Already you can see there are two components the Verifier is considering: the type of degree and the quality of the university. The university (Issuer) needs to maintain its reputation for the degree to be worth having. This is why you can say something like “A Harvard degree doesn’t mean what it used to mean.” 
 
@@ -387,14 +366,7 @@ You might notice that there’s another entity in many of these cases, and we ca
 ![alt_text](images/image5.png "image_tooltip")
 
 
-The image below shows the general architecture for that type of system. 
-
-
-
-<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image6.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image6.png "image_tooltip")
+(Image)
 
 
 The Verifier might know the Issuer, or they might not. The Verifier has to meet the qualifications to be on the Registry, and the Verifier can look at the registry to find out if the Issuer is a good one. Nobody gets to look at what I have in my hands unless I show it to them. 
@@ -478,9 +450,6 @@ By default, Issuers are offered 2 types of credentials: Membership (In good stan
 
 
 
-<p id="gdcalert7" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image7.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert8">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image7.png "image_tooltip")
 
 
@@ -499,12 +468,7 @@ Note: The Verifiable Community protocol is agnostic to how organizations keep th
 
 Issuers have defined the rules that are required for approvals. Anyone who is authorized to approve someone for membership can enter the name of the person into the system to initiate the process as well as provide the first approval for the member or members they add. The system will also allow uploading of a list file for bulk approval.
 
-
-
-<p id="gdcalert8" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image8.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert9">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image8.png "image_tooltip")
+(Image)
 
 
 After adding the new member or performing a bulk upload, the person will either approve issuance of the certificate, decline, or abstain. It is possible that someone will have the job of uploading membership requests but not approve all of them. For example, if someone uploads a list of applicants for membership, but they can only vouch for the ones they know, they may not be in a position to give final approval for the certification.
@@ -513,12 +477,7 @@ Where more than one approval is needed to issue a certificate, approvers are sen
 
 In systems where an objective criteria needs to be met (for example, in a DAO where someone needs to work a certain amount of time or hold an NFT), the app will have an API which allows for automation of the process.
 
-
-
-<p id="gdcalert9" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image9.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert10">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image9.png "image_tooltip")
+(Image)
 
 
 
@@ -537,12 +496,7 @@ Acceptance and validation of certificates will be possible on a customizable bas
 
 The process will be as follows:
 
-
-
-<p id="gdcalert10" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image10.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert11">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image10.png "image_tooltip")
+(Image)
 
 
 
@@ -559,13 +513,13 @@ Services could be online services, such as access to gated content, or in-person
 
 ## Design considerations
 
-&lt;rant>
+<I> Open rant
 
 It drives us crazy to hear government officials talk about how they “assign” people identities and how there are people who don’t have identities because a government authority didn’t give them an identity. Identity isn’t assigned. It’s just there. If your government disappears tomorrow, you aren’t going to evaporate suddenly. Last names didn’t even exist until a thousand years ago, when English Barons decided it would be easier to collect taxes from people if they could list them all. 
 
 It frightens us that there are entities who can “erase” your online identity in different ways. De-platforming and shadow banning are new concepts that convey the inordinate power held by commercial entities to impact people’s social lives and livelihoods. Governments, too, are designing digital identities which give the bureaucracy the technical ability to revoke digital identity capabilities, rendering people unable to receive basic services. 
 
-&lt;/rant>
+</i> Close rant
 
 The Verifiable Community puts identity where it belongs: in the hands of the individual holding credentials, and at the discretion of the issuer to vouch for any individual that the issuer wants to vouch for. With that in mind, the following design considerations inform the technical specifications:
 
