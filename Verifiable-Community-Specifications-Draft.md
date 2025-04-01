@@ -11,7 +11,7 @@ Document history:
 * v1.0 author Grace Rachmany, Sept 2024
 * v1.1, Grace Rachmany, October 30 2024 
     * Integrating comments from the team on this document, plus Bernhard Frey’s initial comments ([commented document Kopie here](https://docs.google.com/document/d/1kGWEYuml9vaMx-CYfWSm8SlUFifaXGKpAV7oMJ-0CUI/edit)). 
-    * Many comments were left in for further team discussion. 
+    * Many comments were left in for further team discussion. partners
     * Decision was made to create a “White Paper” / Business Plan for outside consumption
 
 
@@ -308,23 +308,7 @@ Problem
 
 
 
-* They ask Steeve to transfer a minimal amount of tokens to the DAOTreasury [or sign something, if they're more advanced :) ] right now
-
-Issues with this process
-
-
-
-* Steeve has to do this each time she goes to a GigaLandDAO location
-    * Steeve is doxxed each time, which might make her uncomfortable
-    * The process might quite a bit of time, especially if all wallets are to be verified (e.g. to calculate Steeve’s amount of status tokens across all wallets)
-* No one with the right permissions might be there; the verification has to be scheduled in advance
-* Steeve has to show up with (physical) access to her private keys (e.g. hardware wallets), which might become a physical security concern if that became more broadly known (e.g. robberies)
-
-Alternative solution
-
-
-
-* GigaLand’s Verifiable Credential proves that Steeve is trusted. Megaland can out how long he has held the membership. If anything goes wrong, Steeve knows his membership can be revoked and GigaLand could revoke his business license as well. MegaLand knows that this vouch means that MegaLand will provide mutual services and compensate them if there is a problem.
+* GigaLand’s Verifiable Credential proves that Steeve is trusted. Megaland can out how long he has held the membership. If anything goes wrong, Steeve knows their membership can be revoked and GigaLand could revoke their business license as well. MegaLand knows that this vouch means that MegaLand will provide mutual services and compensate them if there is a problem.
 * GigaLandDAO would like to issue an ID to Steeve once, which she could use at each property/event, etc. of GigaLandDAO
 
 Furthermore, that same ID should be valid at other network states and/or events
