@@ -217,6 +217,8 @@ Real life examples of reputation scores:
 
 In all of the above cases, the algorithm of the score is somewhat opaque, and it is possible for any of those entities to weigh the scores to benefit themselves. For example, Uber might observe that people give lower ratings if their skin color doesn’t match the skin color of the driver, and they might compensate for that in their algorithm. We aren’t saying that happens, we are just saying we have no way of knowing. 
 
+Because of the need for value judgements by centralized authorities, we have decided **NOT** to implement ratings or scores. Instead, the Registry system allows for validation and a decentralized and transparent architecture. Below are use cases for the registries for our system.
+
 
 ### De-nation coalition
 
