@@ -90,8 +90,7 @@ For context: While Sideways is mainly concerned with IRL human interactions and 
 **Human challenge: **A billion people today are unable to prove their identities for a variety of reasons (collapse of their government, non-person status in the eyes of the regime, etc.). Others may wish to opt out, for example, those joining “Network States”, either formally or informally. Article 6 of the Declaration of Human Rights states “Everyone has the right to recognition everywhere as a person before the law.” That right is completely independent of belonging to a nation. For a variety of reasons, people may wish to declare themselves a legal person, independent of a particular nationhood, and people have the right to do so. Yet, to date, no interoperable digital solution is available. One of the basic requirements for implementation of commons-based approaches, as outlined by by the P2P Foundation, is to have clear “membranes” to recognize membership of aligned organizations. (Different attempts in the Web3 space tend not to be interoperable, similar to other existing types of organizational memberships. Similarly, the UN has used digital identifiers for refugees, but these identities are typically used for exclusion rather than inclusion, such as denying right-to-movement across borders for refugees.)
 
 **Organizational Challenge: **How can an organization maintain and evolve cultural norms and ensure that members continue to represent those cultural norms consistently? The approach taken in this paper sees the organization as the basic unit of human functioning, and allows each organization to maintain its own standards. An organization is any group of 3 or more people operating under a recognizable name. A network or ecosystem is a collaboration among multiple groups. 
-
-(Competitive table illustration)
+![Comparison Gaps Network Membership](https://drive.google.com/file/d/1y283OG7lAUJsgZVd2RDjAghKnjTpo8wJ/view?usp=drive_link)
 
 
 
@@ -111,8 +110,7 @@ Digital identity crept up on us. Digital identity wasn’t even a thing 30 years
 
 No government can assign you personhood. No protocol can assign you personhood. Your humanity and personhood exist independent of these entities. You are free to declare your associations. At first, as these systems are nascent, most people will have parallel identities in the default system as well as identities in these new systems. Over time, at different paces, different people and communities will choose to live more of their lives in alternative systems. We are attempting to make that possible through fundamental infrastructure that most of us take for granted. Without such infrastructure, we remain fragmented liferafts. With such infrastructure we can create flotillas and eventually islands of coherence.
 
-
-## (Add some imagery from Sideways comic here)\
+![Who Can Access a Network](https://drive.google.com/file/d/1KH6D6H4rCojmkHzfFwBmdCAzllQw1PRq/view?usp=drive_link)
 
 
 ## Design assumptions
@@ -209,13 +207,11 @@ Another approach to intermediaries is using machine-generated algorithms to prov
 
 Real life examples of reputation scores:
 
-
-
 * Credit ratings
 * Gitcoin Passport
 * Online reviews (Amazon, Google, Uber, Upwork)
 
-In all of the above cases, the algorithm of the score is somewhat opaque, and it is possible for any of those entities to weigh the scores to benefit themselves. For example, Uber might observe that people give lower ratings if their skin color doesn’t match the skin color of the driver, and they might compensate for that in their algorithm. We aren’t saying that happens, we are just saying we have no way of knowing. 
+In all of the above cases, the algorithm of the score is somewhat opaque, and it is possible for any of those entities to weigh the scores to benefit themselves. For example, Uber might observe that people give lower ratings if their skin color doesn’t match the skin color of the driver, and they might compensate for that in their algorithm. We aren’t saying that happens, we are just saying we have no way of knowing. To implement such a system, "someone" would need to be the authority on how to weigh ratings. Deciding on "no weight" creates bias. 
 
 Because of the need for value judgements by centralized authorities, we have decided **NOT** to implement ratings or scores. Instead, the Registry system allows for validation and a decentralized and transparent architecture. Below are use cases for the registries for our system.
 
@@ -247,7 +243,6 @@ Earth Huggers Unite (EHU) is a coalition providing a registry of organizations s
 **Problem background**
 
 
-
 * Steeve is a member of GigaLandDAO. Onchain, Steeve has 3 wallets (1 on ETH, 1 on Polygon, 1 on Solana) with which she has been putting assets to GigaLandDAO treasury and participated in voting.
 * GigaLandDAO owns 3 locations with houses/beds, etc. to which members have access: 1 in Boston, 1 in London, 1 in Hanoi
 * Steeve physically shows up in Hanoi and wants access to that house
@@ -255,11 +250,9 @@ Earth Huggers Unite (EHU) is a coalition providing a registry of organizations s
 **Problem**
 
 
-
 * How do the people in Hanoi know that "Meatbag Steeve" is the owner of the 3 famed wallets?
 
 **Answer**
-
 
 
 * They ask Steeve to transfer a minimal amount of tokens to the DAOTreasury [or sign something, if they're more advanced :) ] right now
@@ -329,37 +322,34 @@ The system outlined in this document separates these processes so that the contr
 
 On the first level, it’s easy to imagine this system as an app like the pay application on your mobile phone. 
 
-(Image)
+![PaymentApp](https://drive.google.com/file/d/1JBtZeoMA377zYupBEK0wXLh9MYYwzWtt/view?usp=drive_link)
 
 
 Your app has the details of your bank or credit card. The shop has a point of sale system which knows how to read the credit card, and you approve the purchase. In this system, we would say the bank is the “Issuer” and the shop is a “Verifier”. You are the person in control of the interaction. You could choose a different credit card, for example. Notice also that the Verifier, the shop, can decide that they take cash only. The Verifier has the “access” that you want, and they ultimately can decide what types of money are good at their shop.
 
 An example closer to the identification system described here is the one below, where you get a university degree.
 
-(Image)
+![UniversityDegreeIssuance](https://drive.google.com/file/d/18n55CIwN2f3Jv9mT9FbE7WJYrGciCaSZ/view?usp=drive_link)
 
 The university issues the degree, let’s say it’s an architecture certification. When you apply for the job, you show the degree. The employer decides whether they trust the certification for that job. Already you can see there are two components the Verifier is considering: the type of degree and the quality of the university. The university (Issuer) needs to maintain its reputation for the degree to be worth having. This is why you can say something like “A Harvard degree doesn’t mean what it used to mean.” 
 
-Once you understand this architecture, you can see it anywhere you show any type of credential. When you rent a car, the rental company decides whether your driving license is valid enough. And you are in control of what document you pull out. You might have multiple degrees or more than one driver’s license.
+Once you understand this architecture, you can see it anywhere you show any type of credential. When you rent a car, the rental company decides whether your driving license is valid enough. You are in control of what document you pull out. You might have multiple degrees or more than one driver’s license. The car rental company only gets to see what you show.
 
-You might notice that there’s another entity in many of these cases, and we call that entity the Registry. For academic institutions, there are entities (usually government ministries) which issue a list of “Accredited” universities. Similarly, governments may determine the authorized list of insurance companies. It’s not always a government, for example, the International Shotokan Karate Federation (ISKF) gives a list of official dojos, so if you get a belt (another type of certification), and it is from one of the dojos on the list, that is a valid belt in that particular discipline. 
+You might notice that there’s another entity in many of these cases, and we call that entity the Registry. For academic institutions, there are entities (usually government ministries) which issue a list of “Accredited” universities. Similarly, governments may determine the authorized list of insurance companies. 
 
+![GenericIssuerRegistryVerifier](https://drive.google.com/file/d/1p1bmf83gGxcdlrqjX8VTlwnWruJNyTeZ/view?usp=drive_link)
 
+It’s not always a government, for example, the International Shotokan Karate Federation (ISKF) gives a list of official dojos, so if you get a belt (another type of certification), and it is from one of the dojos on the list, that is a valid belt in that particular discipline. 
 
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image5.png "image_tooltip")
-
-
-(Image)
-
+![Registry](https://drive.google.com/file/d/1Ov0c8bMzf5pfRc4nwlFWkbzmjyCnhJkT/view?usp=drive_link)
 
 The Verifier might know the Issuer, or they might not. The Verifier has to meet the qualifications to be on the Registry, and the Verifier can look at the registry to find out if the Issuer is a good one. Nobody gets to look at what I have in my hands unless I show it to them. 
 
-When it comes to “control” or “decentralization”, it is obvious that there can be any number of issuers. There are plenty of educational institutions that are not accredited (like the dojos). Anyone can create their own class and issue a certificate. Anyone can ask you to show a certificate. What is less obvious today is that the Registry can be decentralized. Except in the karate example, if you look online, you’ll see dozens of different ones, and I’m sure someone knows the difference between Shidokan and Shokotan and Karate-Do, and I’m sure they are very important distinctions even though they mean nothing to me. 
+When it comes to “control” or “decentralization”, it is obvious that there can be any number of issuers. There are plenty of educational institutions that are not accredited (like the dojos). Anyone can create their own class and issue a certificate. Anyone can ask you to show a certificate. What is less obvious today is that the Registry can be decentralized. In the Karate example, it's decentralized because there are lots of "schools". I’m sure someone knows the difference between Shidokan and Shokotan and Karate-Do, and I’m sure they are very important distinctions even though they mean nothing to me. 
 
-This might seem like a trivial example, but you can see how it applies to different certificates in an Verifiable Community system. Different Network States, DAOs, and NGOs could be Issuers of identification certificates. They could also be Verifiers, and there could be many other Verifiers. Each Network State would have a different Registry they refer to when deciding what other certificates to accept.
+![DojoRegistries](https://drive.google.com/file/d/1frGp0aQKl7aWIpYN-4mcZxSLhraeb1O8/view?usp=drive_link)
+
+This might seem like a trivial example, but you can see how it applies to different certificates in an Verifiable Community system. Actually, you might already feel that the University Accreditation system is flawed and wish there were some other reliable source to know whether a degree is representative of a good education.  Different Network States, DAOs, and NGOs could be Issuers of identification certificates. They could also be Verifiers, and there could be many other Verifiers. Each Network State would have a different Registry they refer to when deciding what other certificates to accept. It's obvious that the Ecovillage Network and the Special Economic Zone networks feel very differently about what it means to be a "good" member organization, so they would each have their own Registries.
 
 
 ## Group rather than individual
@@ -372,7 +362,6 @@ Case for group as the basic unit of operation: Our hypothesis is that it is only
 The credentialing system described in this document could potentially be used for more nuanced reputational certifications. Going back to the dojo example, a dojo could issue digital certificates equivalent to “belts”. Someone could hold a green or purple or red belt from their Karate dojo. In the DAO space, different types of reputation scores are being worked with. Hats provides role-based certificates, Gitcoin provides a “passport” score, and others are working on different ways of more nuanced vouching systems. 
 
 Despite our sense that reputation is a key primitive that can be used to replace some aspects of the monetary system, our research has convinced us that a simplified “Good Standing” system is the most practical approach to reputation for several reasons:
-
 
 
 * The complexity of reputation issuance and interpretation needs to be adapted for so many different use cases that it is impossible to generalize. We often say “We didn’t get the Semantic Web, but we did get flight aggregators.” In other words, systems and organizations that need reputation scores for specific applications need to create their own measurement and aggregation techniques. Today, almost all of the online reputation systems are closed (think AirBnB or Uber). 
@@ -407,7 +396,6 @@ The examples in our [Use Cases](#use-cases-10) section represent a variety of di
 ## Design considerations
 
 
-
 * Assumption that users are non-technical: all user interfaces must be super easy to use.
 * Interoperability: anyone can develop an app based on open protocols.
 * Initial defaults are simply the boundaries of the application, but the protocol can support significant expansion. 
@@ -428,15 +416,13 @@ The examples in our [Use Cases](#use-cases-10) section represent a variety of di
 
 ## Issuer: Defining credentials and issuance requirements
 
-By default, Issuers are offered 2 types of credentials: Membership (In good standing) and Provisionary membership. Credentials can be permanent, time-bound, or revocable. To define a credential, the administrator creates the credential, name, and image, and writes a text-based list of what it means to hold such a credential. They then issue rules on who can issue the credential.
+By default, Issuers are offered 3 types of credentials: Membership (In good standing), Trusted Membership, and Provisionary membership. Credentials can be permanent, time-bound, or revocable. To define a credential, the administrator creates the credential, name, and image, and writes a text-based list of what it means to hold such a credential. They then issue rules on who can issue the credential.
 
 
 
 * User: Administrator, or pre-configured with Sideways when onboarding the organization. Organizations should be able to define capabilities for administrators that require N of M permissions and multiple equal admins (decentralized organization capabilities). 
 
-
-
-![alt_text](images/image7.png "image_tooltip")
+![DefineCertificate](https://drive.google.com/file/d/1QcDOV6Hbn0SW0nTAEmihUM3o3gvdmV3W/view?usp=drive_link)
 
 
 Examples (from [Use cases](#use-cases-10)) of the type of issuance and the issuance requirements:
@@ -447,6 +433,8 @@ Examples (from [Use cases](#use-cases-10)) of the type of issuance and the issua
 * Ecology Extreme issues Provisional Membership to anyone who participates in any of their civil disobedience actions. At each action, there is an on-site coordinator who provides a list of the public key identifiers of participants. Full EE Membership is issued to the core team, coordinators, and anyone who has been arrested or is deemed to be in danger based on their actions. However, EE also maintains a blacklist of individuals who are banned from membership of any kind. This includes anyone who has taken violent actions against living beings, violated the code of conduct against other EE members, or who has leaked secret information. There is a team of 40 authorized administrators who can upload lists of activists to the system for membership approval. At least 3 of the administrators must approve a list before membership is approved for those individuals on the list. EE also issues a Top-Secret credential which is not listed publicly, however a few of their anarchist partners know about this secret credential and honor it accordingly. 
 * Hippiati Commune issues a certificate of contribution to anyone who has volunteered for more than 3 months and had no issues of misconduct, a provisional membership certificate to people who have lived in the commune for 1 year, and full membership to full members, who typically are accepted after 3 years. Provisional membership is also sometimes used if someone is on probation because of misconduct that doesn’t warrant expulsion. Senior council members must unanimously approve any issuance or revocation of membership. The Volunteer coordinator can approve certificates of contribution with the approval of one senior council member.
 
+![AddMember](https://drive.google.com/file/d/1cZMq35UbfMCkhzuriLtTSpdsLLhxCLYM/view?usp=drive_link)
+
 Note: The Verifiable Community protocol is agnostic to how organizations keep their own records. Member organizations might use real or fake names, use Google Docs for their members list, have a secret list or a public blockchain list, or use a piece of paper. It is not the business of the Verifiable Community protocol to dictate how any organization runs itself. The Validators and Registries might care about those things and provide access based on how they perceive another organization, but again, that is not the business of the Verifiable Community protocol. We just provide a communications network upon which aligned organizations can identify members of their partner organizations.
 
 
@@ -454,7 +442,7 @@ Note: The Verifiable Community protocol is agnostic to how organizations keep th
 
 Issuers have defined the rules that are required for approvals. Anyone who is authorized to approve someone for membership can enter the name of the person into the system to initiate the process as well as provide the first approval for the member or members they add. The system will also allow uploading of a list file for bulk approval.
 
-(Image)
+![ApproveMembers](https://drive.google.com/file/d/1PljQZhNz5mT0KWYx4Sj-1soDGWrB_wN7/view?usp=sharing)
 
 
 After adding the new member or performing a bulk upload, the person will either approve issuance of the certificate, decline, or abstain. It is possible that someone will have the job of uploading membership requests but not approve all of them. For example, if someone uploads a list of applicants for membership, but they can only vouch for the ones they know, they may not be in a position to give final approval for the certification.
@@ -462,9 +450,6 @@ After adding the new member or performing a bulk upload, the person will either 
 Where more than one approval is needed to issue a certificate, approvers are sent periodic email notifications to approve new members, and they can log on to the app to see their list of members to approve. For example in the example we gave above for Ecology Extreme, three administrators are needed for activists to achieve good standing.
 
 In systems where an objective criteria needs to be met (for example, in a DAO where someone needs to work a certain amount of time or hold an NFT), the app will have an API which allows for automation of the process.
-
-(Image)
-
 
 
 ## Registry: creating and publishing registries
@@ -482,8 +467,7 @@ Acceptance and validation of certificates will be possible on a customizable bas
 
 The process will be as follows:
 
-(Image)
-
+![ValidatorScenarios](https://drive.google.com/file/d/1qV51KYCZ3R_0dhw1Kepbr-nPX6-ux_6s/view?usp=drive_link)
 
 
 
@@ -503,16 +487,15 @@ Services could be online services, such as access to gated content, or in-person
 
 It drives us crazy to hear government officials talk about how they “assign” people identities and how there are people who don’t have identities because a government authority didn’t give them an identity. Identity isn’t assigned. It’s just there. If your government disappears tomorrow, you aren’t going to evaporate suddenly. Last names didn’t even exist until a thousand years ago, when English Barons decided it would be easier to collect taxes from people if they could list them all. 
 
-It frightens us that there are entities who can “erase” your online identity in different ways. De-platforming and shadow banning are new concepts that convey the inordinate power held by commercial entities to impact people’s social lives and livelihoods. Governments, too, are designing digital identities which give the bureaucracy the technical ability to revoke digital identity capabilities, rendering people unable to receive basic services. 
+It frightens us that there are entities who can “erase” your online identity in different ways. De-platforming and shadow banning are new concepts that convey the inordinate power held by commercial entities to impact people’s social lives and livelihoods. Governments, too, are designing digital identities which give the bureaucracy the technical ability to revoke digital identity capabilities, rendering people unable to receive basic services. This happens **everywhere**. In Europe today, more than 300,000 people are stateless. Many are targeted ethnic minorities, but many are stateless because of corruption or incompetence. To the individual, it doesn't matter why their identity has been stripped from them. The effects are the same. 
 
 </i> Close rant
 
 The Verifiable Community puts identity where it belongs: in the hands of the individual holding credentials, and at the discretion of the issuer to vouch for any individual that the issuer wants to vouch for. With that in mind, the following design considerations inform the technical specifications:
 
 
-
 * Privacy: Credentials must be encrypted and private to every individual. Issuance of the identity is a private transaction between the issuer and the individual receiving the credential. Credentials should never be stored on a public ledger. 
-* Self-custodianship: Ability for every individual to hold their own credentials and store them wherever they want. Custodial services may become a third-party offering, but as a default, the system does not store any credentials. While the issuing entities can revote a particular credential, there is no entity which can impinge on the person’s ability to continue to carry the credentials they have earned. Credentials should be able to be transferable from one app to another based on user preference.
+* Self-custodianship: Ability for every individual to hold their own credentials and store them wherever they want. Custodial services may become a third-party offering, but as a default, the system does not store any credentials. While the issuing entities can revoke a particular credential, there is no entity which can impinge on the person’s ability to continue to carry the credentials they have earned. Credentials should be able to be transferable from one app to another based on user preference.
 * Non-competition: The Verifiable Community system does not compete with other identification systems such as those offered by governments, institutions, or corporations. 
 * Open standards: For ease of use, the Verifiable Community service will offer a front-end application to issuers and verifiers, but the standards will be open so that any app developer can create an interoperable application. Where possible (for example, for registries), the system will rely on third parties to create apps to serve functions that are not core to the business. 
 * Decentralization: At each level of implementation, the system will offer the ability for multiple “authorities”, with no centralizing function. Any entity can define “good standing”. Any entity can decide what credentials to accept. Any entity can issue a registry of valid credentials. Individuals and entities can decide how to store and when to display credentials. The only centralized function is the protocol itself. The protocol will continue to be defined and developed by the users of the Verifiable Community, and it is the intention of the founders to provide a DAO-like structure for participation of all members in the decisions that affect the protocol.
