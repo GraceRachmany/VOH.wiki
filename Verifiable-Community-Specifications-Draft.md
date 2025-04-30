@@ -501,6 +501,172 @@ The Verifiable Community puts identity where it belongs: in the hands of the ind
 * Decentralization: At each level of implementation, the system will offer the ability for multiple “authorities”, with no centralizing function. Any entity can define “good standing”. Any entity can decide what credentials to accept. Any entity can issue a registry of valid credentials. Individuals and entities can decide how to store and when to display credentials. The only centralized function is the protocol itself. The protocol will continue to be defined and developed by the users of the Verifiable Community, and it is the intention of the founders to provide a DAO-like structure for participation of all members in the decisions that affect the protocol.
 * Sovereignty and value-agnosticism: Individuals can use their credentials as they like. Issuers can issue and revoke credentials as they like. Validators can accept credentials as they like and use whatever registries align with their own values. Each entity is sovereign. All entities can offer paid or free services.
 
+<!-----
+
+
+
+Conversion time: 0.73 seconds.
+
+
+Using this Markdown file:
+
+1. Paste this output into your source file.
+2. See the notes and action items below regarding this conversion run.
+3. Check the rendered output (headings, lists, code blocks, tables) for proper
+   formatting and use a linkchecker before you publish this page.
+
+Conversion notes:
+
+* Docs to Markdown version 1.0β44
+* Wed Apr 30 2025 08:16:15 GMT-0700 (PDT)
+* Source doc: Copy of User Stories - Verifiable Communities
+----->
+
+
+
+# User Stories for a Verifiable Communities Group Hub
+
+These are the main functions for a VeCo group hub:
+
+
+
+1. Configuring the verifiable credentials (VCs) to be issued
+2. Assigning VCs to members to prove their membership status
+    1. Uploading a list of members
+    2. Adding a single member
+    3. Approving members via multi-sig (*m* of *n* admin approvals)
+3. Collecting and displaying memberships
+    4. Receiving my first VC (download app)
+    5. Applying for a VC (send an email asking for my membership card to be sent to me) or ask the admins I know to approve my VC membership
+    6. Displaying my VCs to someone who asks for them (selective disclosure)
+    7. Saving a backup of my VCs in a safe way
+
+
+## 1. As a group member I want to:
+
+
+### Receive my first VC (download app)
+
+
+
+1. Member receives an email or link that they have a new VC and they are prompted to download the app.
+2. When they download the app, the initial VC is in the app.
+3. The member is prompted to configure their application, including creating backups of credentials.
+
+
+### Receive VC
+
+
+
+4. Member receives an email or link that they have a new VC.
+5. Member can accept or reject the VC.
+6. If they accept the VC, it is added to their app.
+
+
+### Apply for a VC or ask the admins I know to approve my VC membership
+
+
+
+1. If a member did not receive a VC and they think they should get membership, they can make a request in the app for membership or membership upgrades if they know the email of an administrator for that organization. 
+2. When someone sends a request within the app, the email request reaches the destination admin AND the request shows in the weekly notification email of all admins, until it is either accepted or rejected by an admin. Rejections must include a reason.
+3. If it is rejected, the participant is notified in the app or by email along with the reasons for rejection.
+4. If a participant has made 3 requests for membership within 6 months and been rejected each time, they cannot keep making requests to that organization.
+
+
+### Display my VCs to someone who asks for them (selective disclosure)
+
+
+
+1. In the app, the member sees a searchable list of all their credentials. 
+2. The member selects the credentials to display or transmit to the requesting Verifier.
+3. The Verifier receives the credentials visually and can digitally validate them with (I know this shouldn’t be a QR code… how should it be done? I don’t think we have Verifier software, do we?)
+4. The member chooses their secure login capabilities in case the device malfunctions. (What should we use? Seed phrase? Biometrics? MFA?)
+5. We should use best practices based on crypto wallets (forcing them to re-enter seed phrase words to make sure they really wrote it down, etc.)
+
+Future versions might use social logins to prove that a person is really who they say they are.
+
+
+### Save a backup of my credentials in a safe way
+
+
+
+1. During the initial setup or at any time, the member is prompted to keep a backup of their credentials.
+2. The backup is saved as an encrypted file for safety.
+3. The member can save to a hard drive (external or internal), or to their Google Drive or Apple cloud.
+
+Future versions will allow IPFS or other types of decentralized storage options.
+
+
+### Access my credentials from another device (restore credentials)
+
+Participants should be able to restore their credentials from their backup on the app using their secure seed phrase, MFA or other methodology.
+
+
+## 2. As a group multi-sig admin I want to
+
+
+### Configure the system for the types of memberships available
+
+The initial configuration of the app will be done in coordination with the group team. The team will indicate the members of the core team (trusted members) who will all be issued “Trusted Member” VCs as they are added. 
+
+The team will agree upon the *m* of *n* requirements for approving the VC definitions. All initial administrators will automatically have a Trusted Member VC as well as an admin login.
+
+
+
+1. After login, the initial configurator sees the definition of Trusted Member the 3 levels of VCs they can define (Provisional Member, Member in Good Standing, Trusted Member). They choose the member status they want to define.
+2. The admin adds an image (optional) and a description (required) of the meaning of the VC. 
+3. The admin adds the requirements for approving that type of VC. If the admin allows members to approve or nominate other members, those members will also get admin interfaces.
+4. The admin repeats this process for all 3 VCs (optional). At least one VC needs to be defined, but it is not required to have all 3 levels. Future versions will allow organizations to define custom VCs.
+
+The VC definitions must be approved based on the requirements initially for *m* of *n*, so the list of VC types is sent to all other admins for approval based on the initial requirements.
+
+
+### Add new members
+
+
+
+1. The Add New Members screen allows administrators to:
+    1. Upload a CSV of members to add
+    2. Manually add new members
+2. All fields are optional except for Username
+    3. Username
+    4. Name
+    5. Email address
+    6. Link (this can be used for anything (such as LinkedIn profile, membership application form, whatever the admins want)
+    7. Text field (can be used for anything)
+3. If the users are uploaded from a file, the admin reviews the file and can delete users before approving the list.
+4. After uploading or adding, the admin  clicks “Add” to approve the addition.
+5. A notification shows saying the approval is pending (X) additional administrators, if relevant.
+
+
+### Approve of members that were added by other members
+
+
+
+1. Admins receive daily notifications if there are members they need to approve (or members who should have credentials revoked or upgraded).
+2. On the approval page, the admin sees a list of the members for approval (or revocation/upgrade/downgrade), with the username, email, and other information about the members to be approved.
+3. Admins can check multiple or all members, or approve individual members one by one.
+4. If an admin rejects a request, they can add a note as to why they have rejected the application. That rejection notification is added to the table seen by other admins (with attribution) and can be marked so it can be seen by the member if they are rejected. If the application receives the quorum number of rejections before they reach quorum for approval, their membership is rejected. The rejection reasons approved by the admins can be seen, without attribution, by the individual who is rejected for membership. 
+5. If an admin approves a member who does not have emails, they are given the prompt to send a link to the member. 
+
+
+### Notify member of their VC 
+
+
+
+1. Once a membership or membership upgrade is approved, if the member has an email in the system, they receive an email. They will receive a reminder every 7 days until they claim or reject the VC. (They have the right to reject a VC).
+2. For members who are approved but do not have an email, the Admins receive a weekly notification that there are uncollected VCs from people who don’t have email. Ideally that should be sent to the admin who initially added the person, because presumably they have some other way of contacting them.
+3. When the admin logs in, they see the list of members who do not have emails and have not claimed their VC. They can “copy link” and send it to the member via any electronic method they want.
+
+
+### Revoke membership, upgrade or downgrade (from provisional to full member, for example)
+
+
+
+1. The procedure for revocation is the same as for adding a new member, including the approvals process. When revoking a membership, there must be a reason stated by the admin making the initial request.
+2. The procedure for notification is the same as for approvals
+3. If someone is upgraded, their previous VC does not need to be revoked.
+4. If someone is downgraded, their VC must be revoked.
 
 ## KERI technology
 
